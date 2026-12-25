@@ -52,7 +52,7 @@ Ambience was originally created in 2023 by Claudio Fuentes and Ibrahim Ahmed (st
 
 - [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js)
 - [Leap CLI (`@leap-ai/cli`)](https://github.com/leap-ai/cli) · [Homebrew tap](https://github.com/leap-ai/homebrew-tap)
-- [Wallpapers AI (Next.js starter)](https://github.com/leap-ai/wallpapers-ai)
+- [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI (Next.js starter)](https://github.com/leap-ai/wallpapers-ai)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
 - [All Leap GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=ambience&utm_content=readme_examples)
 - [Security policy](SECURITY.md) · [MIT License](LICENSE)
