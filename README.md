@@ -46,7 +46,7 @@ npm test
 
 ## History and credits
 
-Ambience was originally created in 2023 by Claudio Fuentes and Ibrahim Ahmed (starting from Michael Xieyang Liu's Chrome extension boilerplate). The original 2023 code is preserved under the [`legacy-2023`](https://github.com/leap-ai/ambience/tree/legacy-2023) git tag. This 2026 rewrite removes the retired backend (`api.ambience.page`), drops webpack/React build overhead, and runs cleanly on Manifest V3 with zero runtime dependencies.
+Ambience was originally created in 2023 by the Leap team and Ibrahim Ahmed (starting from Michael Xieyang Liu's Chrome extension boilerplate). The original 2023 code is preserved under the [`legacy-2023`](https://github.com/leap-ai/ambience/tree/legacy-2023) git tag. This 2026 rewrite removes the retired backend (`api.ambience.page`), drops webpack/React build overhead, and runs cleanly on Manifest V3 with zero runtime dependencies.
 
 ## Links
 
