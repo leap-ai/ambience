@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Ambience: AI Wallpapers & Quotes",
+  "version": "2.0.0",
+  "description": "Replace your new tab with calm wallpapers matched to time of day and weather, plus optional Leap API generation with your own key.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "34": "assets/icon-34.png",
+    "128": "assets/icon-128.png"
+  },
+  "permissions": ["storage"],
+  "optional_permissions": ["topSites"],
+  "optional_host_permissions": ["https://api.tryleap.ai/*"],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; style-src 'self'; img-src 'self' data: https://*.public.blob.vercel-storage.com https://*.blob.vercel-storage.com https://*.tryleap.ai https://*.r2.cloudflarestorage.com; connect-src https://api.tryleap.ai;"
+  }
+}

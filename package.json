@@ -1,0 +1,15 @@
+{
+  "name": "ambience",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Manifest V3 new tab Chrome extension with offline time-of-day wallpapers, quotes, optional most visited sites, and optional BYOK Leap API generation.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
